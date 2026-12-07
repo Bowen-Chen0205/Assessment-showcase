@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weekly Specials | The Corner Cafe</title>
+        <link rel="stylesheet" href="Style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>The Corner Cafe</h1>
+        </header>
+
+        <p class="opening-hours">
+            <strong>Opening Hours</strong>
+            <span>Monday-Friday: 6:00 am-3:00 pm</span>
+            <span>Weekends: 7:00 am-2:00 pm</span>
+        </p>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="Index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="specials.html">Specials</a>
+            <a href="findus.html">Find Us</a>
+        </nav>
+
+        <main class="weeklyspecial">
+            <h2>Weekly Specials</h2>
+
+            <div class="slideshow">
+
+                <input type="checkbox" id="pause">
+
+                <div class="specials-window">
+                    <div class="specials-track">
+                        <section class="special">
+                            <h3>Berries & Cream Pancakes</h3>
+
+                            <img class="special-photo" src="../image/special-1.jpg">
+                            
+                            <p><strong>$14.50</strong></p>
+                        </section>
+
+                        <section class="special">
+                            <h3>Blue Hour Float</h3>
+
+                            <img class="special-photo" src="../image/special-2.jpg">
+
+                            <p><strong>Small-$8.50  Large-$10.50</strong></p>
+                        </section>
+
+                        <section class="special">
+                            <h3>Golden Sesame Pastry</h3>
+
+                            <img class="special-photo" src="../image/special-3.jpg">
+
+                            <p><strong>$2.50 each</strong></p>
+                        </section>
+
+                        <section class="special">
+                            <h3>Chocolate Bear Swirl</h3>
+
+                            <img class="special-photo" src="../image/special-4.jpg">
+
+                            <p><strong>$6.50 each</strong></p>
+                        </section>
+                    </div>
+                </div>            
+
+                <label for="pause" class="pause-button">
+                    <span class="pause-text">Pause</span>
+                    <span class="resume-text">Resume</span>
+                </label>
+            </div>
+
+            <section class="specials-menu">
+                <h2>Specials Menu</h2>
+
+                <h3>Snacks</h3>
+                    <ul>
+                        <li><span>Berries & Cream Pancakes</span><span>$14.50</span></li>
+                        <li><span>Golden Sesame Pastry</span><span>$2.50 each</span></li>
+                        <li><span>Chocolate Bear Swirl</span><span>$6.50 each</span></li>
+                    </ul>
+
+                <h3>Drinks</h3>
+                    <table class="drinks" aria-labelledby="specials-drinks-heading">
+                    <thead>
+                        <tr>
+                            <th scope="col">Drink</th>
+                            <th scope="col">Small</th>
+                            <th scope="col">Large</th>
+                            <th scope="col">Jumbo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Blue Hour Float</th>
+                            <td>$8.50</td>
+                            <td>$10.50</td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer>
+            <p>The Corner Cafe</p>
+            <p>Monday-Friday: 6:00 am-3:00 pm</p>
+            <p>Weekends: 7:00 am-2:00 pm</p>
+        </footer>
+
+        <a class="home-button" href="Index.html">O</a>
+    </body>
+</html>
