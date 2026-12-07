@@ -7,6 +7,47 @@
         <link rel="stylesheet" href="Style.css?v=2">
     </head>
 
+    <script>
+    const carousel = document.querySelector('.specials-window');
+    const pause = document.querySelector('#pause');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    const speed = 28; // 每秒移动的像素数
+    let direction = 1;
+    let position = carousel.scrollLeft;
+    let lastTime;
+
+    function animate(time) {
+        const elapsed = lastTime === undefined
+            ? 0
+            : Math.min((time - lastTime) / 1000, 0.05);
+        lastTime = time;
+
+        const end = Math.max(0, carousel.scrollWidth - carousel.clientWidth);
+
+        if (pause.checked || reducedMotion.matches || end === 0) {
+            position = carousel.scrollLeft;
+        } else {
+            position = Math.max(0, Math.min(position, end));
+
+            if (position >= end) direction = -1;
+            if (position <= 0) direction = 1;
+
+            position += direction * speed * elapsed;
+            position = Math.max(0, Math.min(position, end));
+            carousel.scrollLeft = position;
+        }
+
+        requestAnimationFrame(animate);
+    }
+
+    pause.addEventListener('change', () => {
+        position = carousel.scrollLeft;
+    });
+
+    requestAnimationFrame(animate);
+    </script>
+    
     <body>
         <header>
             <h1>The Corner Cafe</h1>
