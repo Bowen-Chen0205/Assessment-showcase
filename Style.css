@@ -272,7 +272,7 @@ body:has(.home-button) {
 
 /*sildeshow-visible area horizontal track and cards*/
 .specials-window {
-    overflow: hidden;
+    overflow-x: auto;
     margin-top: 12px;
 }
 
@@ -282,7 +282,6 @@ body:has(.home-button) {
 
     display: flex;
     gap: var(--gap);
-    animation: slide-specials 40s linear 1s infinite alternate;
 }
 
 .specials-track > .special {
@@ -300,19 +299,6 @@ body:has(.home-button) {
 @media (max-width: 600px) {
     .specials-track {
         --card-width: 86%;
-    }
-}
-
-/*slideshow-move at a constantspeed and pause at each end*/
-@keyframes slide-specials {
-    0%, 3.75%{
-        transform: translateX(0);
-    }
-
-    96.25%, 100% {
-        transform: translateX(
-            calc(100% - 4 * var(--card-width) - 3 * var(--gap))
-        );
     }
 }
 
